@@ -1,0 +1,11 @@
+^hipackage\.Rproj$
+^\.Rproj\.user$
+^\.positai$
+^\.claude$
+^LICENSE\.md$
+^README\.Rmd$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^doc$
+^Meta$
